@@ -86,7 +86,7 @@ https://github.com/ChyenAndy87/app-clima-vue-m7
 1. Clonar el repositorio
 
 ```
-git clone https://github.com/usuario/app-clima-vue.git
+git clone https://github.com/ChyenAndy87/app-clima-vue-m7.git
 ```
 
 2. Entrar a la carpeta del proyecto
